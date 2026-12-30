@@ -1,3 +1,5 @@
+> **[简体中文企业接入指南与免费试跑 (README_CN.md)](./README_CN.md)** · **[中国企业断网专线 & 人民币通道](https://physmatlab.com/cn-enterprise.html)**
+
 <div align="center">
 
 # PhysMat 4-Modality Physical Sensor Dataset (v1.0.0)
